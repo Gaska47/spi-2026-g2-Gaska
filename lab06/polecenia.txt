@@ -1,0 +1,22 @@
+apropos - przeszukuje nazwy i opisy stron podręcznika systemowego 
+cal - wyświetla kalendarz 
+cat - wyświetla zawartość pliku 
+cd - zmienia bieżący katalog 
+clear - czyści ekran terminala 
+cp - kopiuje pliki i katalogi 
+date - wyświetla aktualną datę i godzinę 
+file - określa typ pliku 
+git add - dodaje pliki do śledzenia w Git 
+git clone - klonuje repozytorium 
+git commit - zapisuje zmiany w repozytorium 
+git config - konfiguruje ustawienia Git 
+git push - wysyła zmiany do zdalnego repozytorium 
+git status - wyświetla status repozytorium 
+id - wyświetla identyfikator użytkownika i grup 
+less - wyświetla zawartość pliku 
+ls - wyświetla zawartość katalogu 
+mkdir - tworzy katalog 
+mv - przenosi lub zmienia nazwę pliku 
+pwd - wyświetla bieżący katalog 
+rm - usuwa pliki i katalogi 
+touch - tworzy pusty plik whoami - wyświetla nazwę aktualnego użytkownika
