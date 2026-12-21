@@ -1,0 +1,806 @@
+/* Declarations for math functions.
+   Copyright (C) 1991-2022 Free Software Foundation, Inc.
+   This file is part of the GNU C Library.
+
+   The GNU C Library is free software; you can redistribute it and/or
+   modify it under the terms of the GNU Lesser General Public
+   License as published by the Free Software Foundation; either
+   version 2.1 of the License, or (at your option) any later version.
+
+   The GNU C Library is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+   Lesser General Public License for more details.
+
+   You should have received a copy of the GNU Lesser General Public
+   License along with the GNU C Library; if not, see
+   <https://www.gnu.org/licenses/>.  */
+
+/*
+ *	ISO C99 Standard: 7.12 Mathematics	<math.h>
+ */
+
+
+#include <bits/libc-header-start.h>
+
+# warning This will cause compilation problems.
+#endif
+
+__BEGIN_DECLS
+
+#include <bits/types.h>
+
+/* Get machine-dependent vector math functions declarations.  */
+#include <bits/math-vector.h>
+
+/* Gather machine dependent type support.  */
+#include <bits/floatn.h>
+
+/* Value returned on overflow.  With IEEE 754 floating point, this is
+   +Infinity, otherwise the largest representable positive value.  */
+#if __GNUC_PREREQ (3, 3)
+#else
+/* This may provoke compiler warnings, and may not be rounded to
+   +Infinity in all IEEE 754 rounding modes, but is the best that can
+   be done in ISO C while remaining a constant expression.  10,000 is
+   greater than the maximum (decimal) exponent for all supported
+   floating-point formats and widths.  */
+#endif
+# if __GNUC_PREREQ (3, 3)
+# else
+# endif
+#endif
+#if __HAVE_FLOAT16 && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT32 && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT64 && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT128 && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT32X && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT64X && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+#if __HAVE_FLOAT128X && __GLIBC_USE (IEC_60559_TYPES_EXT)
+#endif
+
+/* IEEE positive infinity.  */
+# if __GNUC_PREREQ (3, 3)
+# else
+# endif
+
+/* IEEE Not A Number.  */
+# if __GNUC_PREREQ (3, 3)
+# else
+/* This will raise an "invalid" exception outside static initializers,
+   but is the best that can be done in ISO C while remaining a
+   constant expression.  */
+# endif
+#endif /* __USE_ISOC99 */
+
+#if __GLIBC_USE (IEC_60559_BFP_EXT)
+/* Signaling NaN macros, if supported.  */
+# if __GNUC_PREREQ (3, 3)
+# endif
+#endif
+#if (__HAVE_FLOAT16					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT32					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT64					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT128					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT32X					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT64X					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+#if (__HAVE_FLOAT128X					\
+     && __GLIBC_USE (IEC_60559_TYPES_EXT)		\
+#endif
+
+/* Get __GLIBC_FLT_EVAL_METHOD.  */
+#include <bits/flt-eval-method.h>
+
+
+    float_t	floating-point type at least as wide as `float' used
+		to evaluate `float' expressions
+    double_t	floating-point type at least as wide as `double' used
+		to evaluate `double' expressions
+*/
+# if __GLIBC_FLT_EVAL_METHOD == 0 || __GLIBC_FLT_EVAL_METHOD == 16
+# elif __GLIBC_FLT_EVAL_METHOD == 1
+# elif __GLIBC_FLT_EVAL_METHOD == 2
+# elif __GLIBC_FLT_EVAL_METHOD == 32
+# elif __GLIBC_FLT_EVAL_METHOD == 33
+# elif __GLIBC_FLT_EVAL_METHOD == 64
+# elif __GLIBC_FLT_EVAL_METHOD == 65
+# elif __GLIBC_FLT_EVAL_METHOD == 128
+# elif __GLIBC_FLT_EVAL_METHOD == 129
+# else
+#  error "Unknown __GLIBC_FLT_EVAL_METHOD"
+# endif
+#endif
+
+/* Define macros for the return values of ilogb and llogb, based on
+   __FP_LOGB0_IS_MIN and __FP_LOGBNAN_IS_MIN.
+
+    FP_ILOGB0	Expands to a value returned by `ilogb (0.0)'.
+    FP_ILOGBNAN	Expands to a value returned by `ilogb (NAN)'.
+    FP_LLOGB0	Expands to a value returned by `llogb (0.0)'.
+    FP_LLOGBNAN	Expands to a value returned by `llogb (NAN)'.
+
+*/
+
+#include <bits/fp-logb.h>
+# if __FP_LOGB0_IS_MIN
+# else
+# endif
+# if __FP_LOGBNAN_IS_MIN
+# else
+# endif
+#endif
+#if __GLIBC_USE (IEC_60559_BFP_EXT_C2X)
+# if __WORDSIZE == 32
+# else
+# endif
+# if __FP_LOGB0_IS_MIN
+# else
+# endif
+# if __FP_LOGBNAN_IS_MIN
+# else
+# endif
+#endif
+
+/* Get the architecture specific values describing the floating-point
+
+    FP_FAST_FMA
+    FP_FAST_FMAF
+    FP_FAST_FMAL
+		generally executes about as fast as a multiply and an add.
+		implemented directly with a hardware multiply-add instructions.
+*/
+
+#include <bits/fp-fast.h>
+
+#if __GLIBC_USE (IEC_60559_BFP_EXT_C2X)
+/* Rounding direction macros for fromfp functions.  */
+enum
+  {
+    FP_INT_UPWARD =
+      FP_INT_UPWARD,
+    FP_INT_DOWNWARD =
+      FP_INT_DOWNWARD,
+    FP_INT_TOWARDZERO =
+      FP_INT_TOWARDZERO,
+    FP_INT_TONEARESTFROMZERO =
+      FP_INT_TONEARESTFROMZERO,
+    FP_INT_TONEAREST =
+      FP_INT_TONEAREST,
+  };
+#endif
+
+/* The file <bits/mathcalls.h> contains the prototypes for all the
+   actual math functions.  These macros are used for those prototypes,
+   so we can easily declare each function as both `name' and `__name',
+   and can declare the float versions `namef' and `__namef'.  */
+
+
+  __SIMD_DECL (__MATH_PRECNAME (function, suffix)) \
+  __MATHCALL (function, suffix, args)
+
+  __SIMD_DECL (__MATH_PRECNAME (function, suffix)) \
+  __MATHDECL(type, function,suffix, args)
+
+  __MATHDECL (_Mdouble_,function,suffix, args)
+  __MATHDECL_1(type, function,suffix, args); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args)
+  __MATHDECLX (_Mdouble_,function,suffix, args, attrib)
+  __MATHDECL_1(type, function,suffix, args) __attribute__ (attrib); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args) __attribute__ (attrib)
+  extern type __MATH_PRECNAME(function,suffix) args __THROW
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+   redirections.  */
+  __MATHDECL_1(type, function, suffix, args)
+
+  extern type __REDIRECT_NTH (__MATH_PRECNAME (function, suffix), args, to)
+
+#include <bits/mathcalls-helper-functions.h>
+#include <bits/mathcalls.h>
+
+
+
+/* Include the file of declarations again, this time using `float'
+   instead of `double' and appending f to each function name.  */
+
+# include <bits/mathcalls-helper-functions.h>
+# include <bits/mathcalls.h>
+
+
+extern float __nldbl_nexttowardf (float __x, long double __y)
+				  __THROW __attribute__ ((__const__));
+extern float __REDIRECT_NTH (nexttowardf, (float __x, long double __y),
+			     __nldbl_nexttowardf)
+     __attribute__ ((__const__));
+extern double __REDIRECT_NTH (nexttoward, (double __x, long double __y),
+			      nextafter) __attribute__ ((__const__));
+extern long double __REDIRECT_NTH (nexttowardl,
+				   (long double __x, long double __y),
+				   nextafter) __attribute__ ((__const__));
+#    endif
+#   endif
+
+  __MATHREDIR(type, function, suffix, args, __CONCAT(function,suffix))
+
+#  elif __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+extern float __REDIRECT_NTH (nexttowardf, (float __x, long double __y),
+			    __nexttowardf_to_ieee128)
+  __attribute__ ((__const__));
+extern double __REDIRECT_NTH (nexttoward, (double __x, long double __y),
+			     __nexttoward_to_ieee128)
+  __attribute__ ((__const__));
+
+
+#    endif
+#   endif
+
+
+  __ ## function ## ieee128 ## suffix
+  __ ## function ## f128 ## suffix
+
+  __MATHREDIR (type, function, suffix, args, __REDIRTO (function, suffix))
+  __MATHREDIR (type, function, suffix, args, __REDIRTO_ALT (alias, suffix))
+#  endif
+
+/* Include the file of declarations again, this time using `long double'
+   instead of `double' and appending l to each function name.  */
+
+#  include <bits/mathcalls-helper-functions.h>
+#  include <bits/mathcalls.h>
+
+
+      || __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+  __MATHDECL_1(type, function, suffix, args)
+#  endif
+# endif /* !(__NO_LONG_DOUBLE_MATH && _LIBC) || __LDBL_COMPAT */
+
+#endif	/* Use ISO C99.  */
+
+/* Include the file of declarations for _FloatN and _FloatNx
+   types.  */
+
+# if __HAVE_DISTINCT_FLOAT16
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT16 || (__HAVE_FLOAT16 && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT32
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT32 || (__HAVE_FLOAT32 && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT64
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT64 || (__HAVE_FLOAT64 && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT128
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT128 || (__HAVE_FLOAT128 && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT32X
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT32X || (__HAVE_FLOAT32X && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT64X
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT64X || (__HAVE_FLOAT64X && !_LIBC).  */
+
+# if __HAVE_DISTINCT_FLOAT128X
+#  include <bits/mathcalls-helper-functions.h>
+# endif
+# if __GLIBC_USE (IEC_60559_TYPES_EXT)
+#  include <bits/mathcalls.h>
+# endif
+#endif /* __HAVE_DISTINCT_FLOAT128X || (__HAVE_FLOAT128X && !_LIBC).  */
+
+
+/* Declare functions returning a narrower type.  */
+  extern _Mret_ func __MATHCALL_NARROW_ARGS_ ## nargs __THROW
+  extern _Mret_ __REDIRECT_NTH (func, __MATHCALL_NARROW_ARGS_ ## nargs, \
+				redir)
+  __MATHCALL_NARROW_NORMAL (func, nargs)
+
+#if __GLIBC_USE (IEC_60559_BFP_EXT_C2X)
+
+# include <bits/mathcalls-narrow.h>
+
+  __MATHCALL_NARROW_REDIR (func, redir, nargs)
+# elif __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+  __MATHCALL_NARROW_REDIR (func, redir, nargs)
+# endif
+# include <bits/mathcalls-narrow.h>
+     || __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+  __MATHCALL_NARROW_NORMAL (func, nargs)
+# endif
+
+  __MATHCALL_NARROW_REDIR (func, redir, nargs)
+# elif __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+  __MATHCALL_NARROW_REDIR (func, redir, nargs)
+# endif
+# include <bits/mathcalls-narrow.h>
+     || __LDOUBLE_REDIRECTS_TO_FLOAT128_ABI == 1
+  __MATHCALL_NARROW_NORMAL (func, nargs)
+# endif
+
+#endif
+
+#if __GLIBC_USE (IEC_60559_TYPES_EXT)
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT32
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT32X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT64
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT64X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT128
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT16 && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32 && __HAVE_FLOAT32X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32 && __HAVE_FLOAT64
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32 && __HAVE_FLOAT64X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32 && __HAVE_FLOAT128
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32 && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32X && __HAVE_FLOAT64
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32X && __HAVE_FLOAT64X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32X && __HAVE_FLOAT128
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT32X && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT64 && __HAVE_FLOAT64X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT64 && __HAVE_FLOAT128
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT64 && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT64X && __HAVE_FLOAT128
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT64X && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+# if __HAVE_FLOAT128 && __HAVE_FLOAT128X
+#  include <bits/mathcalls-narrow.h>
+# endif
+
+#endif
+
+
+/* This variable is used by `gamma' and `lgamma'.  */
+extern int signgam;
+#endif
+
+#if (__HAVE_DISTINCT_FLOAT16			\
+     || __HAVE_DISTINCT_FLOAT32			\
+     || __HAVE_DISTINCT_FLOAT64			\
+     || __HAVE_DISTINCT_FLOAT32X		\
+     || __HAVE_DISTINCT_FLOAT64X		\
+     || __HAVE_DISTINCT_FLOAT128X)
+# error "Unsupported _FloatN or _FloatNx types for <math.h>."
+#endif
+
+/* Depending on the type of TG_ARG, call an appropriately suffixed
+   version of FUNC with arguments (including parentheses) ARGS.
+   Suffixed functions may not exist for long double if it has the same
+   format as double, or for other types with the same format as float,
+   conditional expression, so all suffixed versions of FUNC must
+   return the same type (FUNC may include a cast if necessary rather
+   than being a single identifier).  */
+# if __HAVE_DISTINCT_FLOAT128
+#  error "Distinct _Float128 without distinct long double not supported."
+# endif
+  (sizeof (TG_ARG) == sizeof (float) ? FUNC ## f ARGS : FUNC ARGS)
+#elif __HAVE_DISTINCT_FLOAT128
+# if __HAVE_GENERIC_SELECTION
+#  if __HAVE_FLOATN_NOT_TYPEDEF && __HAVE_FLOAT32
+#  else
+#  endif
+#  if __HAVE_FLOATN_NOT_TYPEDEF && __HAVE_FLOAT64X
+#   if __HAVE_FLOAT64X_LONG_DOUBLE
+#   else
+#   endif
+#  else
+#  endif
+     _Generic ((TG_ARG),			\
+	       float: FUNC ## f ARGS,		\
+	       __MATH_TG_F32 (FUNC, ARGS)	\
+	       long double: FUNC ## l ARGS,	\
+	       __MATH_TG_F64X (FUNC, ARGS)	\
+	       _Float128: FUNC ## f128 ARGS)
+# else
+#  if __HAVE_FLOATN_NOT_TYPEDEF
+#  endif
+     __builtin_choose_expr						\
+     (__builtin_types_compatible_p (__typeof (TG_ARG), float),		\
+      FUNC ## f ARGS,							\
+      __builtin_choose_expr						\
+      (__builtin_types_compatible_p (__typeof (TG_ARG), double),	\
+       FUNC ARGS,							\
+       __builtin_choose_expr						\
+       (__builtin_types_compatible_p (__typeof (TG_ARG), long double),	\
+	FUNC ## l ARGS,							\
+	FUNC ## f128 ARGS)))
+# endif
+#else
+  (sizeof (TG_ARG) == sizeof (float)		\
+   ? FUNC ## f ARGS				\
+   : sizeof (TG_ARG) == sizeof (double)		\
+   ? FUNC ARGS					\
+   : FUNC ## l ARGS)
+#endif
+
+
+/* All floating-point numbers can be put in one of these categories.  */
+enum
+  {
+    FP_NAN =
+      FP_NAN,
+    FP_INFINITE =
+      FP_INFINITE,
+    FP_ZERO =
+      FP_ZERO,
+    FP_SUBNORMAL =
+      FP_SUBNORMAL,
+    FP_NORMAL =
+      FP_NORMAL
+  };
+
+/* GCC bug 66462 means we cannot use the math builtins with -fsignaling-nan,
+   so disable builtins if this is enabled.  When fixed in a newer GCC,
+   the __SUPPORT_SNAN__ check may be skipped for those versions.  */
+
+/* Return number of classification appropriate for X.  */
+      || __glibc_clang_prereq (2,8))					      \
+     /* The check for __cplusplus allows the use of the builtin, even
+	when optimization for size is on.  This is provided for
+	libstdc++, only to let its configure test work when it is built
+	expected in C++ mode, since libstdc++ provides its own version
+     FP_NORMAL, FP_SUBNORMAL, FP_ZERO, x)
+# else
+# endif
+
+/* Return nonzero value if sign of X is negative.  */
+# if __GNUC_PREREQ (6,0) || __glibc_clang_prereq (3,3)
+  /* In C++ mode, __MATH_TG cannot be used, because it relies on
+     __builtin_types_compatible_p, which is a C-only builtin.
+     The check for __cplusplus allows the use of the builtin instead of
+     __MATH_TG. This is provided for libstdc++, only to let its configure
+     in C++ mode, since libstdc++ provides its own version of signbit
+# elif __GNUC_PREREQ (4,0)
+# else
+# endif
+
+/* Return nonzero value if X is not +-Inf or NaN.  */
+     || __glibc_clang_prereq (2,8)
+# else
+# endif
+
+/* Return nonzero value if X is neither zero, subnormal, Inf, nor NaN.  */
+     || __glibc_clang_prereq (2,8)
+# else
+# endif
+
+/* Return nonzero value if X is a NaN.  We could use `fpclassify' but
+   we already have this functions `__isnan' and it is faster.  */
+     || __glibc_clang_prereq (2,8)
+# else
+# endif
+
+/* Return nonzero value if X is positive or negative infinity.  */
+# if __HAVE_DISTINCT_FLOAT128 && !__GNUC_PREREQ (7,0) \
+   /* Since __builtin_isinf_sign is broken for float128 before GCC 7.0,
+      use the helper function, __isinff128, with older compilers.  This is
+      only provided for C mode, because in C++ mode, GCC has no support
+      for __builtin_types_compatible_p (and when in C++ mode, this macro is
+    (__builtin_types_compatible_p (__typeof (x), _Float128) \
+     ? __isinff128 (x) : __builtin_isinf_sign (x))
+       || __glibc_clang_prereq (3,7)
+# else
+# endif
+
+/* Bitmasks for the math_errhandling macro.  */
+
+   (except for soft floating point implementations which may only support
+   errno handling).  If errno handling is disabled, exceptions are still
+   supported by GLIBC.  Set math_errhandling to 0 with -ffast-math (this is
+# else
+# endif
+
+#endif /* Use ISO C99.  */
+
+#if __GLIBC_USE (IEC_60559_BFP_EXT_C2X)
+# include <bits/iscanonical.h>
+
+/* Return nonzero value if X is a signaling NaN.  */
+# else
+   /* In C++ mode, __MATH_TG cannot be used, because it relies on
+      __builtin_types_compatible_p, which is a C-only builtin.  On the
+      other hand, overloading provides the means to distinguish between
+      the floating-point types.  The overloading resolution will match
+      the correct parameter (regardless of type qualifiers (i.e.: const
+      and volatile)).  */
+extern "C++" {
+inline int issignaling (float __val) { return __issignalingf (__val); }
+inline int issignaling (double __val) { return __issignaling (__val); }
+inline int
+issignaling (long double __val)
+{
+  return __issignaling (__val);
+#  else
+  return __issignalingl (__val);
+#  endif
+}
+#  if __HAVE_FLOAT128_UNLIKE_LDBL
+   in C++.  */
+inline int issignaling (_Float128 __val) { return __issignalingf128 (__val); }
+#  endif
+} /* extern C++ */
+# endif
+
+/* Return nonzero value if X is subnormal.  */
+
+/* Return nonzero value if X is zero.  */
+#  else
+#  endif
+# else	/* __cplusplus */
+extern "C++" {
+inline int
+iszero (float __val)
+{
+  return __fpclassifyf (__val) == FP_ZERO;
+}
+inline int
+iszero (double __val)
+{
+  return __fpclassify (__val) == FP_ZERO;
+}
+inline int
+iszero (long double __val)
+{
+  return __fpclassify (__val) == FP_ZERO;
+#   else
+  return __fpclassifyl (__val) == FP_ZERO;
+#   endif
+}
+#   if __HAVE_FLOAT128_UNLIKE_LDBL
+     in C++.  */
+inline int
+iszero (_Float128 __val)
+{
+  return __fpclassifyf128 (__val) == FP_ZERO;
+}
+#   endif
+#  else
+template <class __T> inline bool
+iszero (__T __val)
+{
+  return __val == 0;
+}
+#  endif
+} /* extern C++ */
+# endif	/* __cplusplus */
+#endif /* Use IEC_60559_BFP_EXT.  */
+
+/* X/Open wants another strange constant.  */
+#endif
+
+
+/* Some useful constants.  */
+#endif
+
+/* GNU extension to provide float constants with similar names.  */
+#endif
+
+/* The above constants are not adequate for computation using `long double's.
+   Therefore we provide as an extension constants with similar names as a
+   GNU extension.  Provide enough digits for the 128-bit IEEE quad.  */
+#endif
+
+#endif
+
+#endif
+
+#endif
+
+#endif
+
+#endif
+
+#endif
+
+# error "M_* values needed for _Float128x"
+#endif
+
+# if __GNUC_PREREQ (3, 1)
+   unordered numbers.  Many FPUs provide special instructions to support
+   these operations.  Generic support in GCC for these as builtins went
+   in 2.97, but not all cpus added their patterns until 3.1.  Therefore
+   we enable the builtins from 3.1 onwards and use a generic implementation
+   othwerwise.  */
+# else
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+		    !isunordered (__x, __y) && __x > __y; }))
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+		    !isunordered (__x, __y) && __x >= __y; }))
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+		    !isunordered (__x, __y) && __x < __y; }))
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+		    !isunordered (__x, __y) && __x <= __y; }))
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+		    !isunordered (__x, __y) && __x != __y; }))
+/* isunordered must always check both operands first for signaling NaNs.  */
+  (__extension__ ({ __typeof__ (x) __u = (x); __typeof__ (y) __v = (y); \
+		    __u != __v && (__u != __u || __v != __v); }))
+# endif
+#endif
+
+#if __GLIBC_USE (IEC_60559_BFP_EXT_C2X)
+/* An expression whose type has the widest of the evaluation formats
+   of X and Y (which are of floating-point types).  */
+# if __FLT_EVAL_METHOD__ == 2 || __FLT_EVAL_METHOD__ > 64
+# elif __FLT_EVAL_METHOD__ == 1 || __FLT_EVAL_METHOD__ > 32
+# elif __FLT_EVAL_METHOD__ == 0 || __FLT_EVAL_METHOD__ == 32
+# else
+# endif
+
+/* Return X == Y but raising "invalid" and setting errno if X or Y is
+   a NaN.  */
+   __MATH_TG (__MATH_EVAL_FMT2 (x, y), __iseqsig, ((x), (y)))
+# else
+/* In C++ mode, __MATH_TG cannot be used, because it relies on
+   __builtin_types_compatible_p, which is a C-only builtin.  Moreover,
+   the comparison macros from ISO C take two floating-point arguments,
+   which need not have the same type.  Choosing what underlying function
+   to call requires evaluating the formats of the arguments, then
+   selecting which is wider.  The macro __MATH_EVAL_FMT2 provides this
+   information, however, only the type of the macro expansion is
+   relevant (actually evaluating the expression would be incorrect).
+   Thus, the type is used as a template parameter for __iseqsig_type,
+   which calls the appropriate underlying function.  */
+extern "C++" {
+template<typename> struct __iseqsig_type;
+
+template<> struct __iseqsig_type<float>
+{
+  static int __call (float __x, float __y) throw ()
+  {
+    return __iseqsigf (__x, __y);
+  }
+};
+
+template<> struct __iseqsig_type<double>
+{
+  static int __call (double __x, double __y) throw ()
+  {
+    return __iseqsig (__x, __y);
+  }
+};
+
+template<> struct __iseqsig_type<long double>
+{
+  static int __call (long double __x, long double __y) throw ()
+  {
+    return __iseqsigl (__x, __y);
+#  else
+    return __iseqsig (__x, __y);
+#  endif
+  }
+};
+
+#  if __HAVE_FLOAT128_UNLIKE_LDBL
+     in C++.  */
+template<> struct __iseqsig_type<_Float128>
+{
+  static int __call (_Float128 __x, _Float128 __y) throw ()
+  {
+    return __iseqsigf128 (__x, __y);
+  }
+};
+#  endif
+
+template<typename _T1, typename _T2>
+inline int
+iseqsig (_T1 __x, _T2 __y) throw ()
+{
+#  if __cplusplus >= 201103L
+#  else
+#  endif
+  return __iseqsig_type<_T3>::__call (__x, __y);
+}
+
+} /* extern "C++" */
+# endif /* __cplusplus */
+
+#endif
+
+__END_DECLS
+
+
+#endif /* math.h  */
