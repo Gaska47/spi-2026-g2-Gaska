@@ -1,0 +1,39 @@
+/* Gather machine dependent type support.  */
+    float_t	floating-point type at least as wide as `float' used
+    double_t	floating-point type at least as wide as `double' used
+#define __MATHDECL_VEC(type, function,suffix, args) \
+  __MATHDECL(type, function,suffix, args)
+#define __MATHDECL(type, function,suffix, args) \
+  __MATHDECL_1(type, function,suffix, args); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args)
+#define __MATHDECLX(type, function,suffix, args, attrib) \
+  __MATHDECL_1(type, function,suffix, args) __attribute__ (attrib); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args) __attribute__ (attrib)
+#define __MATHDECL_1_IMPL(type, function, suffix, args) \
+  extern type __MATH_PRECNAME(function,suffix) args __THROW
+#define __MATHDECL_1(type, function, suffix, args) \
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+#define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHDECL_1(type, function, suffix, args)
+#define __MATHREDIR(type, function, suffix, args, to) \
+  extern type __REDIRECT_NTH (__MATH_PRECNAME (function, suffix), args, to)
+#   define __MATHDECL_1(type, function,suffix, args) \
+  __MATHREDIR(type, function, suffix, args, __CONCAT(function,suffix))
+#   define __MATHDECL_1(type, function, suffix, args) \
+  __MATHREDIR (type, function, suffix, args, __REDIRTO (function, suffix))
+#   define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHREDIR (type, function, suffix, args, __REDIRTO_ALT (alias, suffix))
+#   define __MATHDECL_1(type, function, suffix, args) \
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+#   define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHDECL_1(type, function, suffix, args)
+/* Declare functions returning a narrower type.  */
+/* Depending on the type of TG_ARG, call an appropriately suffixed
+   does not have a real floating type.  The definition may use a
+   return the same type (FUNC may include a cast if necessary rather
+/* ISO C99 defines some generic macros which work on any data type.  */
+      the correct parameter (regardless of type qualifiers (i.e.: const
+/* An expression whose type has the widest of the evaluation formats
+   which need not have the same type.  Choosing what underlying function
+   information, however, only the type of the macro expansion is
+   Thus, the type is used as a template parameter for __iseqsig_type,
