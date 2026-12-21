@@ -1,0 +1,6 @@
+find-demo/dane/pusty.dat
+find-demo/dane/3072.dat
+find-demo/dane/5121.dat
+find-demo/dane/5120.dat
+find-demo/dane/6144.dat
+find-demo/dane/6145.dat
