@@ -1,0 +1,1099 @@
+/usr/include/mtd/mtd-user.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/mtd/nftl-user.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/mtd/mtd-abi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/mtd/inftl-user.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/mtd/ubi-user.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/rdma/rdma_user_rxe.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/cxgb4-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/rdma_user_cm.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/rdma_netlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/rdma/mlx4-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/ib_user_ioctl_verbs.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/mthca-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/bnxt_re-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/rdma/qedr-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/ib_user_verbs.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/ib_user_sa.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/mlx5-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/rvt-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/rdma/efa-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/rdma/irdma-abi.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB */
+/usr/include/rdma/hfi/hfi1_ioctl.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/rdma/hfi/hfi1_user.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/rdma/hns-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/rdma_user_ioctl.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/siw-abi.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) or BSD-3-Clause */
+/usr/include/rdma/vmw_pvrdma-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/rdma/ib_user_mad.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/rdma/ocrdma-abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/X11/dri/xf86dri.h:Copyright 2000 VA Linux Systems, Inc.
+/usr/include/X11/dri/xf86driproto.h:Copyright 2000 VA Linux Systems, Inc.
+/usr/include/X11/XF86keysym.h: * Key syms within this range must match the Linux kernel
+/usr/include/netpacket/packet.h:/* Definitions for use with Linux AF_PACKET sockets.
+/usr/include/linux/ptrace.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/screen_info.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/loop.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/time.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfs3.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pci.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/times.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/route.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/psample.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/taskstats.h:/* SPDX-License-Identifier: LGPL-2.1 WITH Linux-syscall-note */
+/usr/include/linux/coff.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/coff.h:#define	COFF_I386MAGIC	        0x14c   /* Linux's system    */
+/usr/include/linux/coff.h:/* Linux COFF must have this "optional" header. Standard COFF has no entry
+/usr/include/linux/map_to_7segment.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_packet.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/llc.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/llc.h: * IEEE 802.2 User Interface SAPs for Linux, data structures and indicators.
+/usr/include/linux/kcov.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfs4_mount.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipv6.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nitro_enclaves.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cxl_mem.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/auxvec.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_cablemodem.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/rtnetlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_arcnet.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/mii.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/qnxtypes.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/f2fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_eql.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rose.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rose.h: * These are the public elements of the Linux kernel Rose implementation.
+/usr/include/linux/dlm_plock.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/input-event-codes.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/tty_flags.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mroute.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/adb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fsmap.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/utime.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/raid/md_p.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/raid/md_p.h:   md_p.h : physical layout of Linux RAID devices
+/usr/include/linux/raid/md_u.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/raid/md_u.h:   md_u.h : user <=> kernel API between Linux raidtools and RAID drivers
+/usr/include/linux/vsockmon.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/xilinx-v4l2-controls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/i2o-dev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_bonding.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/lirc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/isdn/capicmd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/isdn/capicmd.h: * CAPI 2.0 Interface for Linux
+/usr/include/linux/pfkeyv2.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cgroupstats.h:/* SPDX-License-Identifier: LGPL-2.1 WITH Linux-syscall-note */
+/usr/include/linux/pg.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/tc_ematch/tc_em_ipt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_ematch/tc_em_cmp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_ematch/tc_em_meta.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_ematch/tc_em_text.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_ematch/tc_em_nbyte.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/prctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sockios.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/sockios.h:/* Linux-specific socket ioctls */
+/usr/include/linux/io_uring.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR MIT */
+/usr/include/linux/atmarp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/ch9.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/ch9.h: * Wireless USB 1.0 (spread around).  Linux has several APIs in C that
+/usr/include/linux/usb/ch9.h: * - the master/host side Linux-USB kernel driver API;
+/usr/include/linux/usb/ch9.h: * - the Linux "gadget" slave/device/peripheral side driver API.
+/usr/include/linux/usb/ch9.h: * through the Linux-USB APIs, they are not converted to cpu byte
+/usr/include/linux/usb/ch9.h:/* USB 2.0 defines three speeds, here's how Linux identifies them */
+/usr/include/linux/usb/video.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/g_uvc.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/usb/audio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/cdc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/functionfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/g_printer.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/usb/midi.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/gadgetfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/ch11.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/cdc-wdm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/raw_gadget.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usb/tmc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/seg6_hmac.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sonet.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/termios.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hdlcdrv.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hdlcdrv.h: * The Linux soundcard driver for 1200 baud and 9600 baud packet radio
+/usr/include/linux/atmclip.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/errqueue.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/can/error.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can/j1939.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/can/isotp.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can/isotp.h: * We can strongly assume, that the Linux Kernel implementation of
+/usr/include/linux/can/raw.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can/gw.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can/vxcan.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/can/bcm.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can/netlink.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/vbox_vmmdev_types.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR CDDL-1.0) */
+/usr/include/linux/mpls_iptunnel.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/dlm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dma-heap.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/phonet.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cec.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/nubus.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atmioc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sonypi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fsl_hypervisor.h:/* SPDX-License-Identifier: ((GPL-2.0+ WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/nilfs2_api.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/hid.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/nvram.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/suspend_ioctls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/chio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_macsec.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/filter.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/filter.h: * Linux Socket Filter Data Structures
+/usr/include/linux/rio_mport_cdev.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/stat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/utsname.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tty.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tty.h:#define N_IRDA		11	/* Linux IrDa - http://irda.sourceforge.net/ */
+/usr/include/linux/fscrypt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fscrypt.h: * Payload of Linux keyring key of type "fscrypt-provisioning", referenced by
+/usr/include/linux/toshiba.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/toshiba.h:/* toshiba.h -- Linux driver for accessing the SMM on Toshiba laptops 
+/usr/include/linux/atm_zatm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/usbdevice_fs.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/wireless.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/wireguard.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR MIT */
+/usr/include/linux/atm_nicstar.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atmdev.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/capability.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/capability.h: ** Linux-specific capabilities
+/usr/include/linux/fb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_TTL.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_ah.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_LOG.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ip_tables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ip_tables.h: * Unlike BSD Linux inherits IP options so you don't have to use a raw
+/usr/include/linux/netfilter_ipv4/ipt_ecn.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_ECN.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_ttl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4/ipt_REJECT.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipmi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/bcm933xx_hcs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nvme_ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/msdos_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/xattr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipu-isys.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cifs/cifs_mount.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/cifs/cifs_netlink.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/ipc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mei.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/mei.h: * Intel Management Engine Interface (Intel MEI) Linux driver
+/usr/include/linux/udp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/gen_stats.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nexthop.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/packet_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ife.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fib_rules.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/remoteproc_cdev.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/remoteproc_cdev.h: * Copyright (c) 2020, The Linux Foundation. All rights reserved.
+/usr/include/linux/ioam6.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/dns_resolver.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/module.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atm_eni.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/target_core_user.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_fddi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/hyperv.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hyperv.h: * Flag values for the hv_vss_check_feature. Linux supports only
+/usr/include/linux/hyperv.h: * An implementation of HyperV key value pair (KVP) functionality for Linux.
+/usr/include/linux/hyperv.h: * In Linux, we implement the KVP functionality in two components:
+/usr/include/linux/ppdev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/uhid.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/signal.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vdpa.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/hdlc/ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sysinfo.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sed-opal.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_pppox.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_pppox.h: * Linux PPP over X - Generic PPP transport layer sockets
+/usr/include/linux/if_pppox.h: * Linux PPP over Ethernet (PPPoE) Socket Implementation (RFC 2516) 
+/usr/include/linux/magic.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vm_sockets_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sem.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netlink_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/stm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/net_dropmon.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/lp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_addrlabel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netdevice.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv4.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/scif_ioctl.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/ip.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/posix_acl.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/pkt_sched.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nsfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/firewire-cdev.h: * from all cards of the Linux host.  @source_node_id, @destination_node_id, and
+/usr/include/linux/firewire-cdev.h: * and Linux' %CLOCK_MONOTONIC_RAW.
+/usr/include/linux/apm_bios.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/bpfilter.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/v4l2-dv-timings.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/media-bus-format.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/edd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/aufs_type.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mroute6.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipv6_route.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/ipv6_route.h: *	Linux INET6 implementation 
+/usr/include/linux/blkzoned.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/inotify.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/inotify.h: * Inode based directory notification for Linux
+/usr/include/linux/spi/spi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/spi/spidev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/serial_reg.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/uvcvideo.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rpl_iptunnel.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/dlm_device.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/zorro_ids.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pidfd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atm_he.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/net_namespace.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/auto_fs.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/auto_fs.h: * This file is part of the Linux kernel and is made available under
+/usr/include/linux/auto_fs.h: * autofs_wqt_t stays constant between 32- and 64-bit Linux kernels so that we
+/usr/include/linux/kdev_t.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/memfd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cryptouser.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atmmpc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_LOG.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6_tables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6_tables.h: * Unlike BSD Linux inherits IP options so you don't have to use
+/usr/include/linux/netfilter_ipv6/ip6t_mh.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_frag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_ah.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_ipv6header.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_hl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_REJECT.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_opts.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_srh.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_rt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_HL.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6/ip6t_NPT.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_pppol2tp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_pppol2tp.h: * Linux PPP over L2TP (PPPoL2TP) Socket Implementation (RFC 2661)
+/usr/include/linux/net.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/net.h: *		This is the master header file for the Linux NET layer,
+/usr/include/linux/hsi/hsi_char.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hsi/cs-protocol.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fcntl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/firewire-constants.h:/* Linux firewire-core (Juju) specific tcodes */
+/usr/include/linux/firewire-constants.h:/* Linux firewire-core (Juju) specific rcodes */
+/usr/include/linux/iommu.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/close_range.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/socket.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/eventpoll.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/ppp_defs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ppp_defs.h: * Linux implements both 32-bit and 64-bit time_t versions
+/usr/include/linux/libc-compat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/libc-compat.h:/* Linux headers included first, and we must define everything
+/usr/include/linux/libc-compat.h:/* Linux headers included first, and we must define everything
+/usr/include/linux/posix_acl_xattr.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/atmlec.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sched.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cuda.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fsl_mc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/landlock.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/android/binderfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/android/binder.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mptcp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fiemap.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/uio.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/zorro.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ip6_tunnel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfsacl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfsd/stats.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfsd/debug.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfsd/cld.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/nfsd/export.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/romfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/meye.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/mtio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mtio.h: * linux/mtio.h header file for Linux. Written by H. Bergman
+/usr/include/linux/rkisp1-config.h:/* SPDX-License-Identifier: ((GPL-2.0+ WITH Linux-syscall-note) OR MIT) */
+/usr/include/linux/tc_act/tc_gact.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_pedit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_ipt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_bpf.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_mirred.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_skbedit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_connmark.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_gate.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_vlan.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_ct.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_sample.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_ife.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_ctinfo.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_skbmod.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_mpls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_nat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_defact.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_csum.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tc_act/tc_tunnel_key.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/um_timetravel.h: * This is the message passed between the host (user-mode Linux instance)
+/usr/include/linux/elf-em.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/elf-em.h:				   Linux.  */
+/usr/include/linux/elf-em.h:#define EM_BPF		247	/* Linux BPF - in-kernel virtual machine */
+/usr/include/linux/igmp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/igmp.h: *	Linux NET3:	Internet Group Management Protocol  [IGMP]
+/usr/include/linux/veth.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/stddef.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bsg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_fc.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/userio.h:/* SPDX-License-Identifier: LGPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fadvise.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_plip.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/input.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/audit.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/audit.h: * 1400 - 1499 SE Linux use
+/usr/include/linux/audit.h:#define AUDIT_AVC		1400	/* SE Linux avc denial or grant */
+/usr/include/linux/audit.h:#define AUDIT_SELINUX_ERR	1401	/* Internal SE Linux Errors */
+/usr/include/linux/atmppp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cm4000_cs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tcp_metrics.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/seg6_iptunnel.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/mctp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cciss_defs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_link.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/blktrace_api.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/btf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_bridge.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_bridge.h: *	Linux ethernet bridge
+/usr/include/linux/smiapp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ppp-ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/omapfb.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/adfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/l2tp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/openvswitch.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/auto_fs4.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/auto_fs4.h: * This file is part of the Linux kernel and is made available under
+/usr/include/linux/shm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tls.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/linux/nl80211-vnd-intel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sock_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/wait.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/watch_queue.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/v4l2-common.h:/* SPDX-License-Identifier: ((GPL-2.0+ WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/atmsap.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ioprio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/random.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/posix_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nbd-netlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tiocl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sysctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/uleds.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/dccp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tipc.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/bcache.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/videodev2.h:/* SPDX-License-Identifier: ((GPL-2.0+ WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/videodev2.h: *  Video for Linux Two header file
+/usr/include/linux/ioam6_genl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/vm_sockets.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/byteorder/little_endian.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/byteorder/big_endian.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bpf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bpf.h: * 		kernel documentation, available from the Linux sources in file
+/usr/include/linux/bpf.h: * 		The Linux kernel has two versions for cgroups: there are
+/usr/include/linux/bpf.h: * 		Note that before Linux 4.13, only hardware perf event can be
+/usr/include/linux/bpf.h: * 		*samples/bpf/trace_output_user.c* in the Linux kernel source
+/usr/include/linux/bpf.h: * 		Since Linux 4.7, usage of this helper has mostly been replaced
+/usr/include/linux/bpf.h: *		The Linux kernel route table can configure MTUs on a more
+/usr/include/linux/vfio_zdev.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/misc/bcm_vk.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/am437x-vpfe.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dlmconstants.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dvb/video.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/osd.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/version.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/frontend.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/audio.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/net.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/dmx.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/dvb/ca.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/virtio_fs.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/i8k.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/i8k.h: * i8k.h -- Linux driver for accessing the SMM BIOS on Dell laptops
+/usr/include/linux/perf_event.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/net_tstamp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/unix_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfs_mount.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipu-psys.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atmapi.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mmc/ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rio_cm_cdev.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/cciss_ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_alg.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_alg.h: * Linux v4.12 and later removed the 64-byte limit on salg_name[]; it's now an
+/usr/include/linux/erspan.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dm-log-userspace.h:/* SPDX-License-Identifier: LGPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/virtio_scmi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/i2c.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/v4l2-mediabus.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_infiniband.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/linux/sound.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/serial_core.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fpga-dfl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kcm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/serio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/iso_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/in_route.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rtc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dlm_netlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sched/types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/in6.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/in6.h: *	Linux INET6 implementation 
+/usr/include/linux/rpmsg_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipsec.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/reboot.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/reboot.h: * KEXEC       Restart system using a previously loaded Linux kernel
+/usr/include/linux/atm_idt77105.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bpqether.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/string.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tipc_sockets_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ethtool.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ethtool.h: * ethtool.h: Defines for Linux ethtool.
+/usr/include/linux/ethtool.h: * strings in any string set (from Linux 2.6.34).
+/usr/include/linux/nfs2.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/selinux_netlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/switchtec_ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/aspeed-lpc-ctrl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/nilfs2_ondisk.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/hidraw.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/baycom.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/baycom.h: * The Linux BAYCOM driver for the Baycom serial 1200 baud modem
+/usr/include/linux/efs_fs_sb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/lwtunnel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netrom.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netrom.h: * These are the public elements of the Linux kernel NET/ROM implementation.
+/usr/include/linux/usbip.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kernel-page-flags.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pktcdvd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/udmabuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rxrpc.h:/* SPDX-License-Identifier: GPL-2.0-or-later WITH Linux-syscall-note */
+/usr/include/linux/ethtool_netlink.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/kcmp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/surface_aggregator/cdev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/surface_aggregator/dtx.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/acrn.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/udf_fs_i.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/udf_fs_i.h: * This file is intended for the Linux kernel/module. 
+/usr/include/linux/idxd.h:/* SPDX-License-Identifier: LGPL-2.1 WITH Linux-syscall-note */
+/usr/include/linux/in.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/ioam6_iptunnel.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/joystick.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/vduse.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/synclink.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/ivtvfb.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/mmtimer.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/oom.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/wmi.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/hw_breakpoint.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rds.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR Linux-OpenIB) */
+/usr/include/linux/elf-fdpic.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/hsr_netlink.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/time_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/btrfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_arp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_arp.h:#define ARPHRD_IRDA 	783		/* Linux-IrDA			*/
+/usr/include/linux/x25.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/x25.h: * These are the public elements of the Linux kernel X.25 implementation.
+/usr/include/linux/x25.h: *	Linux X.25 Address structure, used for bind, and connect mostly.
+/usr/include/linux/omap3isp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mpls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pmu.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/signalfd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dcbnl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_addr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bpf_perf_event.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vmcore.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/arcfb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/arm_sdei.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mdio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/seg6.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/smc_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/timerfd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/soundcard.h:/* In Linux we need to be prepared for cross compiling */
+/usr/include/linux/soundcard.h:/* Linux specific bits */
+/usr/include/linux/fdreg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/max2175.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/param.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fsi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fsi.h: * handles retries and converts the status to Linux error codes,
+/usr/include/linux/kexec.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/neighbour.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/thermal.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_arp/arpt_mangle.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_arp/arp_tables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_arp/arp_tables.h: * Unlike BSD Linux inherits IP options so you don't have to use a raw
+/usr/include/linux/if_slip.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rseq.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/vboxguest.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR CDDL-1.0) */
+/usr/include/linux/uuid.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/icmp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/vhost.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/blkpg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cfm_bridge.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/futex.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_phonet.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fuse.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-2-Clause) */
+/usr/include/linux/fuse.h: *			execute permission. (Same as Linux VFS behavior).
+/usr/include/linux/ip_vs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kernelcapi.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kernelcapi.h: * Kernel CAPI 2.0 Interface for Linux
+/usr/include/linux/cn_proc.h:/* SPDX-License-Identifier: LGPL-2.1 WITH Linux-syscall-note */
+/usr/include/linux/atalk.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/binfmts.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ax25.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ax25.h: * These are the public elements of the Linux kernel AX.25 code. A similar
+/usr/include/linux/auto_dev-ioctl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/auto_dev-ioctl.h: * This file is part of the Linux kernel and is made available under
+/usr/include/linux/psci.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/virtio_i2c.h:/* SPDX-License-Identifier: GPL-2.0-or-later WITH Linux-syscall-note */
+/usr/include/linux/sync_file.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/seccomp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mrp_bridge.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/ultrasound.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ultrasound.h: * OSS/Free for Linux is distributed under the GNU GENERAL PUBLIC LICENSE (GPL)
+/usr/include/linux/fd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mqueue.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/if_tunnel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nl80211.h: *	%NL80211_VENDOR_ID_IS_LINUX is set, a special Linux ID (not used yet)
+/usr/include/linux/nl80211.h: * a Linux nl80211 vendor ID is used (no such IDs are allocated
+/usr/include/linux/vfio_ccw.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/coresight-stm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tipc_config.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/acct.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/acct.h: *  BSD Process Accounting for Linux - Definitions
+/usr/include/linux/netlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/major.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/major.h:#define MFM_ACORN_MAJOR		21	/* ARM Linux /dev/mfm */
+/usr/include/linux/major.h:#define SHMIQ_MAJOR		85   /* Linux/mips, SGI /dev/shmiq */
+/usr/include/linux/limits.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/inet_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/personality.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/psp-sev.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/seg6_genl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pkt_cls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/patchkey.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/dqblk_xfs.h:/* SPDX-License-Identifier: LGPL-2.1+ WITH Linux-syscall-note */
+/usr/include/linux/cdrom.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cdrom.h: * As of Linux 2.1.x, all Linux CD-ROM application programs will use this 
+/usr/include/linux/cdrom.h: * (and only this) include file.  It is my hope to provide Linux with
+/usr/include/linux/cdrom.h: * now be one, and only one, Linux CD-ROM interface.
+/usr/include/linux/cdrom.h: * Additionally, as of Linux 2.1.x, all Linux application programs 
+/usr/include/linux/ccs.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/netconf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/fanotify.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/securebits.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/elf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vtpm_proxy.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/gpio.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/gpio.h: * @name: the Linux kernel name of this GPIO chip
+/usr/include/linux/ipmi_bmc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mempolicy.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/mempolicy.h: * NUMA memory policies for Linux.
+/usr/include/linux/dm-ioctl.h:/* SPDX-License-Identifier: LGPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/bt-bmc.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/atmbr2684.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/keyboard.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/xfrm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/v4l2-subdev.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_x25.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_x25.h: *  Linux X.25 packet to device interface
+/usr/include/linux/nfs4.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/batadv_packet.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) */
+/usr/include/linux/hash_info.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/vhost_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atm_tcp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/snmp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/un.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/virtio_gpio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/gsmmux.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kvm_para.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/uinput.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/unistd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cycx_cfm.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/scc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hiddev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_nat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_redirect.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_ip.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_stp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_vlan.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_802_3.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_arpreply.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebtables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_mark_t.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_arp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_pkttype.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_mark_m.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_ip6.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_log.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_limit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_among.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_bridge/ebt_nflog.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/i2c-dev.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/cramfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ila.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/reiserfs_xattr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_team.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/pcitest.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hdreg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/swab.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atmsvc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/reiserfs_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/a.out.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_xdp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/gfs2_ondisk.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/vfio.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/sctp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/sctp.h:/* On user space Linux, these live in <bits/socket.h> as an enum.  */
+/usr/include/linux/icmpv6.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hpet.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/falloc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/smc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/virtio_pcidev.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/ppp-comp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/wwan.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/kernel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/phantom.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/qrtr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_tun.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fou.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/const.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/genwqe/genwqe_card.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ptp_clock.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/rpl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_ether.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/if_ether.h:#define ETH_P_IRDA	0x0017		/* Linux-IrDA			*/
+/usr/include/linux/types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/types.h: * Below are truly Linux-specific types that should never collide with
+/usr/include/linux/mman.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/isst_if.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/isst_if.h: * @logical_cpu:	Linux logical CPU number
+/usr/include/linux/isst_if.h: * Used to convert from Linux logical CPU to PUNIT CPU numbering scheme.
+/usr/include/linux/pps.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/devlink.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/cec-funcs.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/matroxfb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/pci_regs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/kvm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/caif/if_caif.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/caif/caif_socket.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/atm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ipmi_msgdefs.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/qnx4_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hdlc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/hdlc.h: * Generic HDLC support routines for Linux
+/usr/include/linux/dma-buf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/cyclades.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/rpmsg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/openat2.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/affs_hardblocks.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/can.h:/* SPDX-License-Identifier: ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/can.h: * struct canfd_frame therefore the CANFD_FDF flag is disregarded by Linux.
+/usr/include/linux/btrfs_tree.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/serial.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/minix_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/media.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/gameport.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_vlan.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/tipc_netlink.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/watchdog.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/bpf_common.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/nbd.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/sunrpc/debug.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_ltalk.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/tcp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/v4l2-controls.h:/* SPDX-License-Identifier: ((GPL-2.0+ WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/linux/v4l2-controls.h: *  Video for Linux Two controls header file
+/usr/include/linux/iio/buffer.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/iio/events.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/iio/types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/connector.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/fsverity.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/radeonfb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/ivtv.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/virtio_pmem.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause */
+/usr/include/linux/xdp_diag.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/msg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter_ipv6.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/gtp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/keyctl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/userfaultfd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/if_hippi.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_TPROXY.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_string.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_socket.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_TEE.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_statistic.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_conntrack_tuple_common.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_tables_compat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_compat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_acct.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_log.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_nfacct.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_conntrack.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_NFLOG.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_ipvs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_cthelper.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_TCPOPTSTRIP.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_rateest.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_IDLETIMER.h:/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_CONNMARK.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_TCPMSS.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_connmark.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_connbytes.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_CONNSECMARK.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/x_tables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_conntrack_tcp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_recent.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_owner.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_queue.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_SECMARK.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_osf.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_CT.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_tables.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_DSCP.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_conntrack_sctp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_ipcomp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_helper.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_policy.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_cttimeout.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_pkttype.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_log.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_RATEEST.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_length.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_iprange.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_cluster.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_realm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_time.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_MARK.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_tcpmss.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_set.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_bpf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_dccp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_mark.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/ipset/ip_set_bitmap.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/ipset/ip_set.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/ipset/ip_set_list.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/ipset/ip_set_hash.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_AUDIT.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_conntrack_ftp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_quota.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_cpu.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_SYNPROXY.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_u32.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_l2tp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_connlimit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_dscp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_nat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_mac.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_physdev.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_connlabel.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_multiport.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_esp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_comment.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_NFQUEUE.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_LOG.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_synproxy.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_addrtype.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_cgroup.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_hook.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nf_conntrack_common.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_ecn.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_hashlimit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_LED.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_tcpudp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_HMARK.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_limit.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_rpfilter.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_CHECKSUM.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_state.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_sctp.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/nfnetlink_conntrack.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_CLASSIFY.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/netfilter/xt_devgroup.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/genetlink.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/capi.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/capi.h: * CAPI 2.0 Interface for Linux
+/usr/include/linux/netfilter_arp.h:/* SPDX-License-Identifier: GPL-1.0+ WITH Linux-syscall-note */
+/usr/include/linux/coda.h: * Linux modifications by 
+/usr/include/linux/resource.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/linux/aspeed-p2a-ctrl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/drm/radeon_drm.h: * Copyright 2000 VA Linux Systems, Inc., Fremont, California.
+/usr/include/drm/etnaviv_drm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/drm/exynos_drm.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/drm/drm.h: * Copyright 2000 VA Linux Systems, Inc., Sunnyvale, California.
+/usr/include/drm/i810_drm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/drm/mga_drm.h: * Copyright 2000 VA Linux Systems, Inc., Sunnyvale, California.
+/usr/include/drm/omap_drm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/drm/i915_drm.h:/* DRM_IOCTL_I915_GEM_EXECBUFFER was removed in Linux 5.13 */
+/usr/include/drm/r128_drm.h: * Copyright 2000 VA Linux Systems, Inc., Sunnyvale, California.
+/usr/include/drm/amdgpu_drm.h: * Copyright 2000 VA Linux Systems, Inc., Fremont, California.
+/usr/include/drm/armada_drm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/drm/lima_drm.h:/* SPDX-License-Identifier: (GPL-2.0 WITH Linux-syscall-note) OR MIT */
+/usr/include/sound/sb16_csp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/tlv.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/asound_fm.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/asound_fm.h: *  Advanced Linux Sound Architecture - ALSA
+/usr/include/sound/firewire.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/sound/snd_sst_tokens.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/sound/sfnt_info.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/skl-tplg-interface.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/sound/hdspm.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/compress_params.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) AND MIT) */
+/usr/include/sound/asoc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/sound/usb_stream.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/asound.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/asound.h: *  Advanced Linux Sound Architecture - ALSA - Driver
+/usr/include/sound/asequencer.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/emu10k1.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/hdsp.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/sound/sof/fw.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/sound/sof/tokens.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/sound/sof/abi.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/sound/sof/header.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR BSD-3-Clause) */
+/usr/include/sound/compress_offload.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/xen/gntdev.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR MIT) */
+/usr/include/xen/gntdev.h: * separately from the Linux kernel or incorporated into other
+/usr/include/xen/privcmd.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR MIT) */
+/usr/include/xen/privcmd.h: * separately from the Linux kernel or incorporated into other
+/usr/include/xen/evtchn.h:/* SPDX-License-Identifier: ((GPL-2.0 WITH Linux-syscall-note) OR MIT) */
+/usr/include/xen/evtchn.h: * separately from the Linux kernel or incorporated into other
+/usr/include/neteconet/ec.h:/* Definitions for use with Linux AF_ECONET sockets.
+/usr/include/xorg/Xwacom.h: * The Linux Wacom Project manages the drivers, libraries, and documentation
+/usr/include/xorg/Xwacom.h: * for configuring and running Wacom tablets under the Linux operating system.
+/usr/include/misc/habanalabs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note
+/usr/include/misc/habanalabs.h: *      throughput. This CB allocation method also reduces the use of Linux
+/usr/include/misc/habanalabs.h: *      DMA-able memory pool. Which are limited and used by other Linux
+/usr/include/misc/habanalabs.h: * The return value of the IOCTL is a standard Linux error code. The possible
+/usr/include/misc/pvpanic.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/misc/uacce/hisi_qm.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/misc/uacce/uacce.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/misc/xilinx_sdfec.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/misc/cxl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/misc/fastrpc.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/misc/ocxl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/c++/11/experimental/bits/simd_math.h:	// work on abs(__x) to reflect the return value on Linux for negative
+/usr/include/c++/11/ext/mt_allocator.h:      // instance, Linux 2.4.18 reports 4070 in
+/usr/include/c++/11/ext/mt_allocator.h:      // /proc/sys/kernel/threads-max, while Linux 2.6.6 reports
+/usr/include/asm-generic/errno-base.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/bitsperlong.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/sembuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/sockios.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/termios.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/poll.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/ucontext.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/mman-common.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/int-l64.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/statfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/ioctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/ioctl.h: * The following is for compatibility across the various Linux
+/usr/include/asm-generic/stat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/setup.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/signal.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/shmbuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/int-ll64.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/msgbuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/fcntl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/fcntl.h: * Before Linux 2.6.33 only O_DSYNC semantics were implemented, but using
+/usr/include/asm-generic/termbits.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/socket.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/ioctls.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/posix_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/signal-defs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/signal-defs.h: * SA_ONESHOT and SA_NOMASK are the historical Linux names for the Single
+/usr/include/asm-generic/siginfo.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/param.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/unistd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/swab.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/mman.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/ipcbuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/errno.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/asm-generic/resource.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/scsi_bsg_ufs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/fc/fc_gs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/fc/fc_ns.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/fc/fc_els.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/fc/fc_fs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/scsi/scsi_netlink_fc.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/scsi/scsi_bsg_fc.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/scsi/cxlflash_ioctl.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/scsi/scsi_netlink.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/scsi/scsi_bsg_mpi3mr.h:/* SPDX-License-Identifier: GPL-2.0-or-later WITH Linux-syscall-note */
+/usr/include/scsi/sg.h:/* Same structure as used by readv() Linux system call. It defines one
+/usr/include/netrose/rose.h:/* These are the public elements of the Linux kernel Rose
+/usr/include/x86_64-linux-gnu/asm/ptrace.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/sgx.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/ldt.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/auxvec.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/sembuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/prctl.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/ucontext.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/statfs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/stat.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/e820.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/signal.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/posix_types_64.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/shmbuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/vsyscall.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/msgbuf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/byteorder.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/ist.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/debugreg.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/posix_types.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/vm86.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/vm86.h: * the Pentium uses them. Linux will return from vm86 mode when both
+/usr/include/x86_64-linux-gnu/asm/msr.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/perf_regs.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/processor-flags.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/sigcontext32.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/hw_breakpoint.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/mce.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/mce.h:	__u32 extcpu;		/* Linux CPU number that detected the error */
+/usr/include/x86_64-linux-gnu/asm/siginfo.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/boot.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/svm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/bootparam.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/bootparam.h: * hardware_subarch can be used on the Linux entry path to revector to a
+/usr/include/x86_64-linux-gnu/asm/bootparam.h: * set up Linux boot parameters or for special care to account for nonstandard
+/usr/include/x86_64-linux-gnu/asm/posix_types_32.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/kvm_para.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/unistd.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/hwcap2.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/ptrace-abi.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/swab.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/a.out.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/sigcontext.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/sigcontext.h: * Linux signal context definitions. The sigcontext includes a complex
+/usr/include/x86_64-linux-gnu/asm/sigcontext.h:	 * Linux saved and restored fs and gs in these slots.  This
+/usr/include/x86_64-linux-gnu/asm/mtrr.h:/* SPDX-License-Identifier: LGPL-2.0+ WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/kvm_perf.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/mman.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/kvm.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/posix_types_x32.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/asm/vmx.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h:// Specific definitions for GNU/Linux  -*- C++ -*-
+/usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h:// Since glibc 2.27 Linux' pthread_self() is usable without linking to libpthread.
+/usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h:// Since glibc 2.34 all Linux pthreads functions are usable without linking to
+/usr/include/x86_64-linux-gnu/bits/time.h:/* System-dependent timing definitions.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/uio-ext.h:/* Operating system-specific extensions to sys/uio.h - Linux version.
+/usr/include/x86_64-linux-gnu/bits/dirent_ext.h:/* System-specific extensions of <dirent.h>.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/uio_lim.h:/* Implementation limits related to sys/uio.h - Linux version.
+/usr/include/x86_64-linux-gnu/bits/mman-linux.h:/* Definitions for POSIX memory map interface.  Linux generic version.
+/usr/include/x86_64-linux-gnu/bits/termios-tcflow.h:/* termios tcflag symbolic contants definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/termios-c_cc.h:/* termios c_cc symbolic constant definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/procfs-extra.h:/* Extra sys/procfs.h definitions.  Generic Linux version.
+/usr/include/x86_64-linux-gnu/bits/termios.h:/* termios type and macro definitions.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/poll.h:/* These are extensions for Linux.  */
+/usr/include/x86_64-linux-gnu/bits/ptrace-shared.h:/* `ptrace' debugger support interface.  Linux version,
+/usr/include/x86_64-linux-gnu/bits/termios-misc.h:/* termios baud platform specific definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/utsname.h:/* Linux provides as additional information in the `struct utsname'
+/usr/include/x86_64-linux-gnu/bits/statx-generic.h:/* This interface is based on <linux/stat.h> in Linux.  */
+/usr/include/x86_64-linux-gnu/bits/fcntl.h:/* O_*, F_*, FD_* bit values for Linux/x86.
+/usr/include/x86_64-linux-gnu/bits/fcntl.h:/* Include generic Linux declarations.  */
+/usr/include/x86_64-linux-gnu/bits/siginfo-consts.h:/* siginfo constants.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/socket.h:/* System-specific socket constants and types.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/socket.h:#define PF_SNA		22	/* Linux SNA Project */
+/usr/include/x86_64-linux-gnu/bits/socket.h:#define PF_LLC		26	/* Linux LLC.  */
+/usr/include/x86_64-linux-gnu/bits/termios-c_oflag.h:/* termios output mode definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/sigstksz.h:/* Definition of MINSIGSTKSZ and SIGSTKSZ.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/termios-struct.h:/* struct termios definition.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/termios-c_lflag.h:/* termios local mode definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/sigaction.h:/* The proper definitions for Linux's sigaction.
+/usr/include/x86_64-linux-gnu/bits/procfs-prregset.h:/* Types of prgregset_t and prfpregset_t.  Generic Linux version.
+/usr/include/x86_64-linux-gnu/bits/local_lim.h:/* Minimum guaranteed maximum values for system limits.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/signal_ext.h:/* System-specific extensions of <signal.h>, Linux version.
+/usr/include/x86_64-linux-gnu/bits/ss_flags.h:/* ss_flags values for stack_t.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/termios-c_cflag.h:/* termios control mode definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/posix_opt.h:/* Define POSIX options for Linux.
+/usr/include/x86_64-linux-gnu/bits/posix_opt.h:   but GNU/Linux applications expect that the corresponding interfaces
+/usr/include/x86_64-linux-gnu/bits/in.h:/* Linux version.  */
+/usr/include/x86_64-linux-gnu/bits/typesizes.h:/* bits/typesizes.h -- underlying types for *_t.  Linux/x86-64 version.
+/usr/include/x86_64-linux-gnu/bits/unistd_ext.h:/* System-specific extensions of <unistd.h>, Linux version.
+/usr/include/x86_64-linux-gnu/bits/unistd_ext.h:   returned value is not subject to caching.  Most Linux system calls
+/usr/include/x86_64-linux-gnu/bits/param.h:/* Old-style Unix parameters and limits.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/rseq.h:/* Restartable Sequences Linux x86 architecture header.
+/usr/include/x86_64-linux-gnu/bits/statx.h:/* statx-related definitions and declarations.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/statx.h:/* This interface is based on <linux/stat.h> in Linux.  */
+/usr/include/x86_64-linux-gnu/bits/statx.h:/* Use the Linux kernel header if available.  */
+/usr/include/x86_64-linux-gnu/bits/socket-constants.h:/* Socket constants which vary among Linux architectures.
+/usr/include/x86_64-linux-gnu/bits/types/stack_t.h:/* Define stack_t.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/socket_type.h:/* Define enum __socket_type for generic Linux.
+/usr/include/x86_64-linux-gnu/bits/socket_type.h:  SOCK_PACKET = 10,		/* Linux specific way of getting packets
+/usr/include/x86_64-linux-gnu/bits/ioctl-types.h:/* Structure types for pre-termios terminal ioctls.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/ioctl-types.h:#define N_IRDA		11	/* Linux IR  */
+/usr/include/x86_64-linux-gnu/bits/mman-map-flags-generic.h:/* Definitions for POSIX memory map interface.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/mman-map-flags-generic.h:   Linux kernel, either have no uapi/asm/mman.h, or have one that
+/usr/include/x86_64-linux-gnu/bits/sigevent-consts.h:/* sigevent constants.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/sigevent-consts.h:				   This is a Linux extension.  */
+/usr/include/x86_64-linux-gnu/bits/fcntl-linux.h:/* O_*, F_*, FD_* bit values for Linux.
+/usr/include/x86_64-linux-gnu/bits/fcntl-linux.h:/* This file contains shared definitions between Linux architectures
+/usr/include/x86_64-linux-gnu/bits/fcntl-linux.h:/* For now, Linux has no separate synchronicity options for read
+/usr/include/x86_64-linux-gnu/bits/signum-arch.h:/* Signal number definitions.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/signum-arch.h:   most Linux systems.  */
+/usr/include/x86_64-linux-gnu/bits/signum-arch.h:   (including both BSD and Linux).  */
+/usr/include/x86_64-linux-gnu/bits/termios-c_iflag.h:/* termios input mode definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/mman.h:/* Definitions for POSIX memory map interface.  Linux/x86_64 version.
+/usr/include/x86_64-linux-gnu/bits/mman.h:/* Include generic Linux declarations.  */
+/usr/include/x86_64-linux-gnu/bits/utmp.h:/* Old Linux name for the EMPTY type.  */
+/usr/include/x86_64-linux-gnu/bits/errno.h:/* Error constants.  Linux specific version.
+/usr/include/x86_64-linux-gnu/bits/errno.h:/* Older Linux headers do not define these constants.  */
+/usr/include/x86_64-linux-gnu/bits/sysmacros.h:   encoded as MMmm.  It is also downward compatible with the Linux kernel,
+/usr/include/x86_64-linux-gnu/bits/pthread_stack_min.h:/* Definition of PTHREAD_STACK_MIN.  Linux version.
+/usr/include/x86_64-linux-gnu/bits/termios-baud.h:/* termios baud rate selection definitions.  Linux/generic version.
+/usr/include/x86_64-linux-gnu/bits/resource.h:/* Bit values & structures for resource limits.  Linux version.
+/usr/include/x86_64-linux-gnu/sys/ptrace.h:/* `ptrace' debugger support interface.  Linux/x86 version.
+/usr/include/x86_64-linux-gnu/sys/ucontext.h:    /* Due to Linux's history we have to use a pointer here.  The SysV/i386
+/usr/include/x86_64-linux-gnu/sys/swap.h:/* Calls to enable and disable swapping on specified locations.  Linux version.
+/usr/include/x86_64-linux-gnu/sys/io.h:   Portability note: not all Linux platforms support this call.  Most
+/usr/include/x86_64-linux-gnu/sys/io.h:   E.g., Linux/Alpha for Alpha PCs supports this.  */
+/usr/include/x86_64-linux-gnu/sys/procfs.h:/* Definitions for core files and libthread_db.  Generic Linux version.
+/usr/include/x86_64-linux-gnu/sys/procfs.h:   used on Linux.  It doesn't have anything to do with the /proc file
+/usr/include/x86_64-linux-gnu/sys/procfs.h:   system, even though Linux has one.
+/usr/include/x86_64-linux-gnu/sys/procfs.h:   front to prevent clashes with Linux definitions, and the typedef
+/usr/include/x86_64-linux-gnu/sys/procfs.h:   but more Linuxy, with things that Linux does not support and which
+/usr/include/x86_64-linux-gnu/sys/procfs.h:/* Register sets.  Linux has different names.  */
+/usr/include/x86_64-linux-gnu/sys/socket.h:   These are all the ones I found on NetBSD and Linux.  */
+/usr/include/x86_64-linux-gnu/sys/cdefs.h:/* The Linux kernel defines __always_inline in stddef.h (283d7573), and
+/usr/include/x86_64-linux-gnu/sys/syscall.h:/* The Linux kernel header file defines macros __NR_*, but some
+/usr/include/x86_64-linux-gnu/sys/quota.h: * (big brother finally hits Linux).
+/usr/include/x86_64-linux-gnu/sys/ttydefaults.h: * System wide defaults for terminal state.  Linux version.
+/usr/include/x86_64-linux-gnu/sys/rseq.h:/* Restartable Sequences exported symbols.  Linux header.
+/usr/include/x86_64-linux-gnu/sys/personality.h:/* Taken verbatim from Linux 2.6 (include/linux/personality.h).  */
+/usr/include/x86_64-linux-gnu/sys/mount.h:/* Header file for mounting/unmount Linux filesystems.
+/usr/include/x86_64-linux-gnu/python3.10/pyconfig.h:/* Define to 1 if the Linux getrandom() syscall is available */
+/usr/include/x86_64-linux-gnu/python3.10/pyconfig.h:   and Linux, the necessary defines are already defined.) */
+/usr/include/x86_64-linux-gnu/python3.10/pyconfig.h:/* Define if compiling using Linux 3.6 or later. */
+/usr/include/x86_64-linux-gnu/python3.10/pyconfig.h:/* Define if compiling using Linux 4.1 or later. */
+/usr/include/x86_64-linux-gnu/python3.10/pyconfig.h:/* Define on Linux to activate all library features */
+/usr/include/rpcsvc/ypclnt.h:/* This functions exists only under BSD and Linux systems.  */
+/usr/include/video/uvesafb.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/video/edid.h:/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/usr/include/video/sisfb.h:/* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
+/usr/include/net/route.h:/* Based on the 4.4BSD and Linux version of this file.  */
+/usr/include/net/if_packet.h:/* Definitions for use with Linux SOCK_PACKET sockets.
+/usr/include/net/if_packet.h:/* This is the SOCK_PACKET address structure as used in Linux 2.0.
+/usr/include/net/if_packet.h:   From Linux 2.1 the AF_PACKET interface is preferred and you should
+/usr/include/net/if_arp.h:/* Based on the 4.4BSD and Linux version of this file.  */
+/usr/include/net/if_arp.h:#define ARPHRD_IRDA	783		/* Linux-IrDA.  */
+/usr/include/elf.h:#define EM_BPF		247	/* Linux BPF -- in-kernel virtual machine */
+/usr/include/netash/ash.h:/* Definitions for use with Linux AF_ASH sockets.
+/usr/include/python3.10/pymath.h:        #else /* Linux */
