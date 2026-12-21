@@ -1,0 +1,4 @@
+  1099 grep4.txt
+  2499 grep5.txt
+   952 grep6.txt
+  4550 total
