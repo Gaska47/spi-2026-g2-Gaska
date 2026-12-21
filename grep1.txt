@@ -1,0 +1,91 @@
+#include <bits/types.h>
+/* Gather machine dependent type support.  */
+/* Define the following typedefs.
+    float_t	floating-point type at least as wide as `float' used
+    double_t	floating-point type at least as wide as `double' used
+typedef float float_t;
+typedef double double_t;
+typedef double float_t;
+typedef double double_t;
+typedef long double float_t;
+typedef long double double_t;
+typedef _Float32 float_t;
+typedef double double_t;
+typedef _Float32x float_t;
+typedef _Float32x double_t;
+typedef _Float64 float_t;
+typedef _Float64 double_t;
+typedef _Float64x float_t;
+typedef _Float64x double_t;
+typedef _Float128 float_t;
+typedef _Float128 double_t;
+typedef _Float128x float_t;
+typedef _Float128x double_t;
+/* The file <bits/mathcalls.h> contains the prototypes for all the
+   actual math functions.  These macros are used for those prototypes,
+#define __MATHDECL_VEC(type, function,suffix, args) \
+  __MATHDECL(type, function,suffix, args)
+#define __MATHDECL(type, function,suffix, args) \
+  __MATHDECL_1(type, function,suffix, args); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args)
+#define __MATHDECLX(type, function,suffix, args, attrib) \
+  __MATHDECL_1(type, function,suffix, args) __attribute__ (attrib); \
+  __MATHDECL_1(type, __CONCAT(__,function),suffix, args) __attribute__ (attrib)
+#define __MATHDECL_1_IMPL(type, function, suffix, args) \
+  extern type __MATH_PRECNAME(function,suffix) args __THROW
+#define __MATHDECL_1(type, function, suffix, args) \
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+#define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHDECL_1(type, function, suffix, args)
+#define __MATHREDIR(type, function, suffix, args, to) \
+  extern type __REDIRECT_NTH (__MATH_PRECNAME (function, suffix), args, to)
+#   define __MATHDECL_1(type, function,suffix, args) \
+  __MATHREDIR(type, function, suffix, args, __CONCAT(function,suffix))
+#   define __MATHDECL_1(type, function, suffix, args) \
+  __MATHREDIR (type, function, suffix, args, __REDIRTO (function, suffix))
+#   define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHREDIR (type, function, suffix, args, __REDIRTO_ALT (alias, suffix))
+#   define __MATHDECL_1(type, function, suffix, args) \
+  __MATHDECL_1_IMPL(type, function, suffix, args)
+#   define __MATHDECL_ALIAS(type, function, suffix, args, alias) \
+  __MATHDECL_1(type, function, suffix, args)
+   types.  */
+/* Declare functions returning a narrower type.  */
+# error "Unsupported _FloatN or _FloatNx types for <math.h>."
+/* Depending on the type of TG_ARG, call an appropriately suffixed
+   format as double, or for other types with the same format as float,
+   does not have a real floating type.  The definition may use a
+   return the same type (FUNC may include a cast if necessary rather
+#   error "Non-typedef _FloatN but no _Generic."
+     (__builtin_types_compatible_p (__typeof (TG_ARG), float),		\
+      (__builtin_types_compatible_p (__typeof (TG_ARG), double),	\
+       (__builtin_types_compatible_p (__typeof (TG_ARG), long double),	\
+/* ISO C99 defines some generic macros which work on any data type.  */
+     __builtin_types_compatible_p, which is a C-only builtin.
+      for __builtin_types_compatible_p (and when in C++ mode, this macro is
+    (__builtin_types_compatible_p (__typeof (x), _Float128) \
+      __builtin_types_compatible_p, which is a C-only builtin.  On the
+      the floating-point types.  The overloading resolution will match
+      the correct parameter (regardless of type qualifiers (i.e.: const
+#   define iszero(x) (((__typeof (x)) (x)) == 0)
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+  (__extension__ ({ __typeof__ (x) __x = (x); __typeof__ (y) __y = (y); \
+  (__extension__ ({ __typeof__ (x) __u = (x); __typeof__ (y) __v = (y); \
+/* An expression whose type has the widest of the evaluation formats
+   of X and Y (which are of floating-point types).  */
+   __builtin_types_compatible_p, which is a C-only builtin.  Moreover,
+   which need not have the same type.  Choosing what underlying function
+   information, however, only the type of the macro expansion is
+   Thus, the type is used as a template parameter for __iseqsig_type,
+template<typename> struct __iseqsig_type;
+template<> struct __iseqsig_type<float>
+template<> struct __iseqsig_type<double>
+template<> struct __iseqsig_type<long double>
+template<> struct __iseqsig_type<_Float128>
+template<typename _T1, typename _T2>
+  typedef decltype (__MATH_EVAL_FMT2 (__x, __y)) _T3;
+  typedef __typeof (__MATH_EVAL_FMT2 (__x, __y)) _T3;
+  return __iseqsig_type<_T3>::__call (__x, __y);
