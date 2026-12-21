@@ -1,0 +1,10 @@
+lrwxrwxrwx 1 root root           2 paź  9 17:54 unxz -> xz
+-rwxr-xr-x 1 root root       84504 paź  9 17:54 xz
+lrwxrwxrwx 1 root root           2 paź  9 17:54 xzcat -> xz
+lrwxrwxrwx 1 root root           6 paź  9 17:54 xzcmp -> xzdiff
+-rwxr-xr-x 1 root root        7023 paź  9 17:54 xzdiff
+lrwxrwxrwx 1 root root           6 paź  9 17:54 xzegrep -> xzgrep
+lrwxrwxrwx 1 root root           6 paź  9 17:54 xzfgrep -> xzgrep
+-rwxr-xr-x 1 root root        6015 paź  9 17:54 xzgrep
+-rwxr-xr-x 1 root root        1799 paź  9 17:54 xzless
+-rwxr-xr-x 1 root root        2162 paź  9 17:54 xzmore
